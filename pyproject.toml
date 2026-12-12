@@ -1,0 +1,14 @@
+[project]
+name = "expense-cli"
+version = "1.1.0"
+description = "Quản lý chi tiêu cá nhân qua dòng lệnh — SQLite, 0 dependency"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ExpenseCLI contributors" }]
+
+[project.scripts]
+expense_cli = "expense_cli.cli:main"
+
+[tool.setuptools]
+packages = ["expense_cli"]
